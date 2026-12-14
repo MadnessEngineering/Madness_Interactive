@@ -212,3 +212,6 @@
 [submodule "projects/common/shellomancy"]
 	path = projects/common/shellomancy
 	url = git@github.com:MadnessEngineering/shellomancy.git
+[submodule "projects/common/madness-sdk"]
+	path = projects/common/madness-sdk
+	url = https://github.com/MadnessEngineering/madness-sdk.git
