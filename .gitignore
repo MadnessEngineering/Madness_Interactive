@@ -24,6 +24,8 @@ projects/python/mcp-auth-cli/mcp_auth.py
 */stripe-sample-code
 /stripe-sample-code
 /.claude/data
+**/.claude/data/
+**/.claude/settings.local.json
 /projects/archive
 .claude_temp/last_tool_use_id.txt
 ellie-monorepo-uml.json
